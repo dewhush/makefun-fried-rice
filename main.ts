@@ -1,4 +1,4 @@
-// The Seriously Upgraded Fried Rice Recipe — writes the recipe to the output dir
+// The Seriously Upgraded Fried Rice Recipe — entrypoint that writes the recipe to the output dir.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const destDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
